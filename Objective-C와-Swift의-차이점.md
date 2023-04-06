@@ -28,12 +28,39 @@ Objective-C의 단독체제였는데요.
 
 그렇다면 왜 기존의 Objective-C를 두고 Swift를 사용하는걸까요?
 
-그 이유는 Objective-C에는 없는 Swift만이 가진 장점들 덕분인데요.
+그 이유는 Objective-C와는 차별화 된 Swift만의 여러가지 특징들 덕분인데요.
 
-그럼 Objective-C와 Swift에는 어떠한 장단점이 있는지 
+두 언어 사이에는 어떠한 차이가 있는지 한번 알아보도록 하겠습니다.
 
-각각의 차이점을 한번 알아봅시다.
+### 2-1. Objective-C와 Swift의 특징 비교
 
-### 2-1. Objective-C와 Swift의 장점
+| Objective-C의 특징 | Swift의 특징 |
+| ------ | ------ |
+| | |
 
-### 2-2. Objective-C와 Swift의 단점 
+### 2-2. Objective-C와 Swift의 장단점 비교
+
+| Objective-C의 장점 | Swift의 장점 |
+| ------ | ------ |
+|  |  |
+|  |  |
+
+| Objective-C의 단점 | Swift의 단점 |
+| ------ | ------ |
+|  |  |
+|  |  |
+
+### 2-3. Objective-C와 Swift의 문법 비교
+
+| Objective-C의 문법 | Swift의 문법 |
+| ------ | ------ |
+| | |
+
+### 2-4. Objective-C와 Swift의 생산성 비교
+
+| Objective-C의 생산성 | Swift의 생산성 |
+| ------ | ------ |
+| | |
+
+# 3. 정리
+
