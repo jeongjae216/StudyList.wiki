@@ -1,1 +1,1 @@
-# Objective-C와 Swift의 차이점
+# 1. Objective-C와 Swift란 무엇인가?
