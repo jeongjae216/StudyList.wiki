@@ -90,3 +90,6 @@ Swift가 문법, 성능, 생산성 면에서 Objective-C보다 우수하므로,
 
 기존의 Objective-C로 개발된 앱들도 점진적으로 Swift로 전환해가는 추세입니다.
 
+### 참고자료
+
+https://blacktrees.tistory.com/entry/iOS-Objective-C-Swift%EB%9E%80
