@@ -30,7 +30,7 @@ MVC 패턴에서 Controller가 하는 역할을 Presenter가 대신 해준다.
 
 # 2. MVC, MVVM, MVP 디자인 패턴의 차이점
 
-### 2-1. 구조
+### 2-1. 구조 비교
 
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F7IE8f%2FbtqBRvw9sFF%2FAGLRdsOLuvNZ9okmGOlkx1%2Fimg.png" width="400">
 
@@ -56,7 +56,7 @@ MVP 패턴
 - View : 사용자에게 보여지는 UI 부분.
 - Presenter : View에서 요청한 정보를 Model로 만들어 View에 전달해 주는 부분. (View와 Model의 징검다리 역할)
 
-### 2-2. 동작
+### 2-2. 동작 비교
 
 | | MVC 패턴 동작 순서 | MVVM 패턴 동작 순서 | MVP 패턴 동작 순서 |
 | ------ | ------ | ------ | ------ |
@@ -67,19 +67,19 @@ MVP 패턴
 | 5 | - | View Model에서 Model로부터 응답 받은 데이터를 가공하여 저장. | Presenter에서 Model에게 응답 받은 데이터를 View에게 응답. |
 | 6 | - | View와 View Model을 통해 Data Binding을 하여 사용자에게 화면을 전송. | View에서 Presenter가 응답한 데이터를 이용하여 사용자에게 화면을 전송. |
 
-### 2-3. 특징
+### 2-3. 특징 비교
 
 | MVC 패턴 특징 | MVVM 패턴 동작 특징 | MVP 패턴 동작 특징 |
 | ------ | ------ | ------ |
 | Controller는 여러개의 View를 선택할 수 있는 1:n 구조이며, View를 선택할 뿐 직접 업데이트를 하지는 않는다. | MVVM 패턴은 Command 패턴과 DataBinding 두 가지 패턴을 사용하여 구현되어 있고, 두 가지 패턴을 이용하여 View와 View Model 사이의 의존성을 없앤 것이 특징이며, View Model과 View는 1:n 구조다. | Presenter는 View와 Model의 인스턴스를 가지고 있어 둘을 이어주는 역할을 하며, Presenter와 View는 1:1 구조다. |
 
-### 2-4. 장점
+### 2-4. 장점 비교
 
 | MVC 패턴 장점 | MVVM 패턴 장점 | MVP 패턴 장점 |
 | ------ | ------ | ------ |
 | 보편적으로 널리 사용되고 있는 패턴이며 패턴 중 가장 단순하다. | View와 Model, View와 View Model 사이의 의존성을 없애서 각각의 부분을 독립적으로 만들었기 때문에, 모듈화 하여 개발할 수 있다. | View와 Model의 의존성이 없으며, MVC 패턴의 단점이었던 View와 Model의 의존성을 해결하였다. |
 
-### 2-5. 단점
+### 2-5. 단점 비교
 
 | MVC 패턴 단점 | MVVM 패턴 단점 | MVP 패턴 단점 |
 | ------ | ------ | ------ |
