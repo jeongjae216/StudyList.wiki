@@ -132,3 +132,11 @@ AF.request(
 이렇듯 Alamofire는 URLSession을 대신하는 편리한 라이브러리이지만,
 
 URLSession에 대한 사용법도 인지하고 있을 필요성이 있다고 생각한다.
+
+------
+
+### 참고자료
+
+https://velog.io/@simh3077/URLSession%EA%B3%BC-Alamofire%EB%A5%BC-%EB%B9%84%EA%B5%90%ED%95%B4%EB%B3%B4%EC%9E%90.-with-SwiftUI#-alamofire
+
+https://velog.io/@zaezero/URL-Session%EA%B3%BC-Alamofire#%EA%B7%B8%EB%9F%BC-alamofire%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80
