@@ -14,13 +14,13 @@
 
 URLSession은 iOS앱에서 HTTP 통신을 하기 위해,
 
-애플에서 제공하는 Swift에 있는 라이브러리이다.
+애플에서 제공하는 Swift와 Objective-C에 있는 라이브러리이다.
 
 ### 1-2. Alamofire란?
 
 Alamofire는 URLSession을 기반으로 하는 HTTP 네트워킹 라이브러리이며,
 
-URLSession을 기반으로 한 만큼 보다 직관적이고 간결하다.
+URLSession보다 더욱 직관적이고 간결하다.
 
 # 2. URLSession과 Alamofire의 차이점
 
@@ -57,7 +57,23 @@ NSData 객체를 사용하여 데이터를 주고 받는 Task이다. 주로 짧�
 4. Websocket:   
 웹소켓 작업은 RFC 6455에 정의된 WebSocket 프로토콜을 사용하여 TCP, TLS를 통해 메시지를 교환한다.
 
-- ### URLSession 코드 예제
+## 2-2. Alamofire
+
+- ### Alamofire 기능
+   - 연결가능한 Request/Response 메서드.
+   - URL/ JSON/ plist 파라미터 인코딩.
+   - 파일/ 데이타/ 스트림/ 멀티파트 폼 데이터 업로드.
+   - Request 또는 Resume 데이터를 활용한 다운로드.
+   - NSURLCredential을 통한 인증.
+   - HTTP 리스폰스 검증.
+   - TLS 인증서와 공개 키 Pinning.
+   - 진행 상태 클로저와 NSProgress.
+   - cURL 디버깅 출력.
+   - 광범위한 단위 테스트 보장.
+
+## 2-3. URLSession과 Alamofire의 코드 비교
+
+#### URLSession 코드 예제
 
 ```Swift
 // URL Session Code
@@ -83,21 +99,7 @@ URLSession.shared.dataTask(with: request, completionHandler: {(data, response, e
 })
 ```
 
-## 2-2. Alamofire
-
-- ### Alamofire 기능
-   - 연결가능한 Request/Response 메서드.
-   - URL/ JSON/ plist 파라미터 인코딩.
-   - 파일/ 데이타/ 스트림/ 멀티파트 폼 데이터 업로드.
-   - Request 또는 Resume 데이터를 활용한 다운로드.
-   - NSURLCredential을 통한 인증.
-   - HTTP 리스폰스 검증.
-   - TLS 인증서와 공개 키 Pinning.
-   - 진행 상태 클로저와 NSProgress.
-   - cURL 디버깅 출력.
-   - 광범위한 단위 테스트 보장.
-
-- ### Alamofire 코드 예제
+#### Alamofire 코드 예제
 
 ```Swift
 AF.request(
@@ -115,13 +117,39 @@ AF.request(
    }
 ```
 
-# 3. 정리
-
 위에 URLSession과 Alamofire의 코드 예제를 보면,
 
 확실히 Alamofire의 코드가 URLSession의 코드보다 더 간략하고 간단한 것을 확인할 수 있다.
 
-그렇다고 무조건 URLSession보다 Alamofire가 더 좋다? 
+어떻게 같은 내용의 코드인데 이렇게 차이가 나는 것일까?
+
+그 이유는 URLSession은 request 객체를 생성하면 Method 설정, 
+
+parameter를 딕셔너리로 만든 후 JSON으로 encoding, 
+
+이후에 httpbody에 넣어주고 따로 header도 addValue로 넣어줘야하며,
+
+completionHandler에서 성공 유무도 따로 검사해줘야한다.
+
+반면에, Alamofire는 request 메소드의 파라미터로 http통신 파라미터를 넣어주면 
+
+encoding 값으로 어떻게 파라미터를 인코딩 할지, 또 어떻게 값이 전달 될 지 정해주고,
+
+URLEncoding.default가 get,head,delete일 경우에는 query 파라미터로 붙히게 되며,
+
+나머지일 경우에는 http body로 값이 전달 된다.
+
+또한 validate로 유효성 체크도 진행 할 수 있으며,
+
+responseJSON,responseData 등 response로 받는 data의 형식도 정할 수 있다.
+
+한마디로, URLSession의 기능들을 Wrapping하여 만든 라이브러리이기 때문에,
+
+URLSession보다 코드가 더 간결할 수 밖에 없다.
+
+# 3. 정리
+
+그렇다면 무조건 URLSession보다 Alamofire가 더 좋을까? 
 
 그건 아니라고 생각한다.
 
