@@ -12,9 +12,9 @@
 
 ### 1-1. URLSession이란?
 
-URLSession은 iOS앱에서 HTTP 통신을 하기 위해,
+URLSession은 iOS에서 제공하는 HTTP를 이용한 네트워킹을 통해, 
 
-애플에서 제공하는 Swift와 Objective-C에 있는 라이브러리이다.
+데이터를 주고받을 수 있도록 도와주는 API를 제공해주는 클래스이다.
 
 ### 1-2. Alamofire란?
 
