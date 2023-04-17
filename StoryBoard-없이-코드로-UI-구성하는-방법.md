@@ -34,7 +34,7 @@ Application Scene Manifest > Scene Configuration > Application Session Role > It
 
 <img src="https://ifh.cc/g/ySra4K.jpg" width="1000">
 
-#### < 수정 전 코드 >
+< 수정 전 코드 >
 
 ```Swift
 guard let windowScene = (scene as? UIWindowScene) else { return }
@@ -43,11 +43,11 @@ self.window = UIWindow(windowScene: windowScene)
 self.window?.rootViewController = ViewController()
 self.window?.makeKeyAndVisible()
 ```
-#### < 추가되는 코드 >
+< 추가되는 코드 >
 
 <img src="https://ifh.cc/g/GsMBfQ.jpg" width="1000">
 
-#### < 수정 후 코드 >
+< 수정 후 코드 >
 
 ------
 
