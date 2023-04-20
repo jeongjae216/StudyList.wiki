@@ -1,0 +1,1 @@
+# 1. AppDelegate와 SeneDelegate란?
