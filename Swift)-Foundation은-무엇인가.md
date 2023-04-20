@@ -1,3 +1,5 @@
+<img src="https://camo.githubusercontent.com/471c6ba43f0f163be29c1b5ae7ba46b4849cc2f075bc0a73b901af14b4524624/68747470733a2f2f646576656c6f7065722e6170706c652e636f6d2f6173736574732f656c656d656e74732f69636f6e732f737769667475692f737769667475692d39367839365f32782e706e67" width="200">
+
 # 1. Foundation이란?
 
 Foundation은 원시 데이터 타입(String, Int, Double), 컬렉션 타입(Array, Dictionary, Set) 및 
