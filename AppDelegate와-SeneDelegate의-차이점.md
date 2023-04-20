@@ -100,8 +100,8 @@ scene이 background로 들어갔을 때 시스템이 자원을 확보하기 위�
 
 AppDelegate에서 처리하는 일과, SceneDelegate에서 처리하는 일에는 차이가 있다.
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbQhfSq%2FbtqSDu2dShk%2FOGnm3P2WLTwxcfGWkFDt1k%2Fimg.png" width="500" height="400">
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fd91AAn%2FbtqSASPRsSj%2FPYR45i1y3sVZ4rlyBOKwI1%2Fimg.png" width="500" height="400">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbQhfSq%2FbtqSDu2dShk%2FOGnm3P2WLTwxcfGWkFDt1k%2Fimg.png" width="700" height="400">
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fd91AAn%2FbtqSASPRsSj%2FPYR45i1y3sVZ4rlyBOKwI1%2Fimg.png" width="700" height="400">
 
 위에 첫번 째 사진은 ios 13 이전의 모습이고, 두번 째 사진은 iOS 13 이후에 모습이다.
 
