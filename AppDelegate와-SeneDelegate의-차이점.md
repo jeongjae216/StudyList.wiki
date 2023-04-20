@@ -6,7 +6,9 @@ iOS 13 이전에는 AppDelegate가 app의 launch, foregrounding, backgrounding �
 
 App Life-Cycle을 관리하는 역할을 하고 있었다.
 
-하지만 iOS 13 이후로 넘어가면서 application의 entry point 역할과 application level의 life-cycle을 관리하는 역할을 한다.
+하지만 iOS 13 이후로 넘어가면서 application의 entry point 역할과 
+
+application level의 life-cycle을 관리하는 역할을 한다.
 
 ### 1-2. SeceneDelegate란?
 
@@ -22,7 +24,9 @@ iOS 13 이후에 AppDelegate의 일부 역할을 분담하기 위해 생겼으�
 
 application의 setup을 이 메소드 안에서 진행하게 된다. 
 
-iOS 12 이하 버전은 multiple window를 지원하지 않았어서 UIWindow 객체에 대한 configuration도 진행했었지만, 
+iOS 12 이하 버전은 multiple window를 지원하지 않았어서 
+
+UIWindow 객체에 대한 configuration도 진행했었지만, 
 
 이제는 multiple window를 지원하기 때문에 여러개의 window 객체를 관리한다.
 
@@ -117,9 +121,7 @@ SceneDelegate는 UI LifeCycle을 담당한다는 차이가 있다.
 
 개발을 하면서 AppDelegate와 SceneDelegate는 모두 중요한 역할을 한다.
 
-각 메소드마다의 특징과 역할을 잘 숙지하여,
-
-상황에 맞게 메소드를 잘 사용하길 바란다.
+각 메소드마다의 특징과 역할을 잘 숙지하여, 상황에 맞게 메소드를 잘 사용하길 바란다.
 
 ------
 
