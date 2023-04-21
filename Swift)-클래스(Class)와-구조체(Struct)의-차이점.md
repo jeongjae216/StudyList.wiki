@@ -64,11 +64,6 @@ var class1 = testClass()
 var class2 = class1
 var class3 = class2
 
-//같은 구조체 인스턴스를 가진 3개의 변수 생성
-var struct1 = testStruct()
-var struct2 = struct1
-var struct3 = struct2
-
 //클래스의 프로퍼티 값 변경
 class1.year = 2022
 class2.year = 2021
@@ -78,6 +73,12 @@ class3.year = 2020
 print(class1.year) // 2020
 print(class2.year) // 2020
 print(class3.year) // 2020
+
+
+//같은 구조체 인스턴스를 가진 3개의 변수 생성
+var struct1 = testStruct()
+var struct2 = struct1
+var struct3 = struct2
 
 //구조체의 프로퍼티 값 변경
 struct1.year = 2022
