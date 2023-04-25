@@ -1,1 +1,1 @@
-# 1. Array와 Dictionary란?
+# 1. Array, Dictionary란?
