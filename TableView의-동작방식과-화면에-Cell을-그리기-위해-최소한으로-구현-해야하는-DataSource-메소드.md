@@ -30,6 +30,8 @@ UITableView 객체에 색션 수와 행의 수를 알려주며, 행의 삽입, �
 
 # 3. 화면에 Cell을 그리기 위해 최소한으로 구현해야 하는 DataSource 매소드
 
+### 1. numberOfRowsInSection
+
 ```Swift
 func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
    retrun (넣을 행의 갯수)
@@ -39,6 +41,8 @@ func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> 
 테이블 뷰의 섹션에 몇개의 행을 넣을 것인지 설정해주는 메소드이다.
 
 반환 값이 Int이기 때문에 넣을 행의 개수를 retrun 해주면 된다.
+
+### 2. cellForRowAt
 
 ```Swift
 func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
