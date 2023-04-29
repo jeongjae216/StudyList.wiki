@@ -62,3 +62,9 @@ GET은 말 그대로 가져온다는 개념의 메소드이고, POST는 수행�
 서버에서 어떠한 데이터를 가져와서 보여줄 때 사용한다. 
 
 이에 비해, POST는 서버상의 데이터 값이나 상태를 바꾸기 위해서 사용한다.
+
+------
+
+### 참고자료
+
+https://velog.io/@songyouhyun/Get%EA%B3%BC-Post%EC%9D%98-%EC%B0%A8%EC%9D%B4%EB%A5%BC-%EC%95%84%EC%8B%9C%EB%82%98%EC%9A%94
